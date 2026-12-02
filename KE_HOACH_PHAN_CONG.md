@@ -7,13 +7,13 @@ Ngôn ngữ: C++ (chương trình console, chuẩn C++11) · Nộp bài: GitHub 
 
 ## 1. Thành viên và vai trò
 
-| # | Họ tên | MSSV | Vai trò | Branch |
-|---|--------|------|---------|--------|
-| 1 | Lương Thị Dương Giang | 257140210033 | **Nhóm trưởng**: kiến trúc, `HeThongDatVe`, menu, ghép code | `feature/he-thong-menu` |
-| 2 | Chu Ngọc Anh | 257140210003 | Cây kế thừa **Ghế** | `feature/ghe` |
-| 3 | Nguyễn Khánh Linh | 257140210055 | Cây kế thừa **Vé** + **VeFactory** | `feature/ve` |
-| 4 | Phạm Thanh Huyền | 257140210044 | **Chính sách hoàn (Strategy)** + **tính thời gian** | `feature/chinh-sach-hoan` |
-| 5 | Bùi Thái Thùy Linh | 257480201062 | **Chuyến bay (sơ đồ ghế 2 chiều)** + **Hành khách** | `feature/chuyen-bay` |
+| # | Họ tên | MSSV | GitHub | Vai trò | Branch |
+|---|--------|------|--------|---------|--------|
+| 1 | Lương Thị Dương Giang | 257140210033 | Giang2101 | **Nhóm trưởng**: kiến trúc, `HeThongDatVe`, menu, ghép code | `feature/he-thong-menu` |
+| 2 | Chu Ngọc Anh | 257140210003 | Chungocanh07 | Cây kế thừa **Ghế** | `feature/ghe` |
+| 3 | Nguyễn Khánh Linh | 257140210055 | khanhlinh060702-source | Cây kế thừa **Vé** + **VeFactory** | `feature/ve` |
+| 4 | Phạm Thanh Huyền | 257140210044 | phamhuyentaonhat-create | **Chính sách hoàn (Strategy)** + **tính thời gian** | `feature/chinh-sach-hoan` |
+| 5 | Bùi Thái Thùy Linh | 257480201062 | blinh5282-ai | **Chuyến bay (sơ đồ ghế 2 chiều)** + **Hành khách** | `feature/chuyen-bay` |
 
 ---
 
@@ -45,7 +45,7 @@ BTL-OOP-DatVeMayBay/
 
 ### 3.1. Lương Thị Dương Giang – Nhóm trưởng
 **Code**
-- Tuần đầu: viết **khung tất cả file `.h`** theo mục 4 (chỉ khai báo, chưa cài đặt) để mọi người code theo cùng một "hợp đồng".
+- Làm đầu tiên: viết **khung tất cả file `.h`** theo mục 4 (chỉ khai báo, chưa cài đặt) để mọi người code theo cùng một "hợp đồng".
 - `NhapLieu.h/.cpp` – hàm nhập an toàn dùng chung:
   - `int nhapSoNguyen(string loiNhac, int min, int max)` – chặn nhập chữ, ngoài phạm vi, nhập rỗng (dùng `getline` rồi chuyển đổi, hoặc `cin.fail()/cin.clear()/cin.ignore()`).
   - `double nhapSoThuc(...)`, `string nhapChuoiKhongRong(...)`, `ThoiDiem nhapThoiDiem(...)`.
@@ -70,7 +70,7 @@ BTL-OOP-DatVeMayBay/
   | `GhePhoThong` | Phổ thông đặc biệt | 2.500.000 đ | 30 kg | Ghế rộng, ưu tiên lên máy bay |
   | `GheThuongGia` | Thương gia | 5.000.000 đ | 40 kg | Phòng chờ, suất ăn cao cấp, ghế ngả phẳng |
 
-- Viết **kịch bản kiểm thử** (test case) cho cả chương trình ở giai đoạn 3.
+- Viết **kịch bản kiểm thử** (test case) cho cả chương trình khi ghép code.
 
 ### 3.3. Nguyễn Khánh Linh – Vé + Factory
 - `Ve` (lớp trừu tượng) → `VeMotChieu`, `VeKhuHoi`.
@@ -80,7 +80,7 @@ BTL-OOP-DatVeMayBay/
   - `ghiChuHuy()` trả về ghi chú khác nhau theo loại vé (vd khứ hồi: hủy thì giải phóng cả 2 ghế).
 - Hàm `huyVe(ThoiDiem luc, ChinhSachHoan* cs)` → trả về số tiền hoàn, **hoàn vé phải đi qua Strategy** (không tự viết if-else tính tiền trong `Ve`).
 - `VeFactory::taoVe(loai, ...)` – tạo đúng đối tượng `VeMotChieu`/`VeKhuHoi` theo lựa chọn của người dùng.
-- Làm **slide thuyết trình** ở giai đoạn 4.
+- Làm **slide thuyết trình**.
 
 ### 3.4. Phạm Thanh Huyền – Chính sách hoàn + Thời gian
 - `ThoiGian.h/.cpp` (**làm trước tiên**, vì người khác cần dùng):
@@ -103,7 +103,7 @@ BTL-OOP-DatVeMayBay/
   - `inSoDoGhe()` – in sơ đồ, đánh dấu ghế đã đặt `[X]`.
   - `Ghe* timGhe(string ma)`, `bool datGhe(string ma)` (**trả về false nếu ghế đã có người → chặn đặt trùng**), `void huyGhe(string ma)`, `int soGheTrong()`.
   - Destructor giải phóng các `Ghe*` đã `new`.
-- Chụp **ảnh màn hình demo** các chức năng ở giai đoạn 4, đưa vào `docs/`.
+- Chụp **ảnh màn hình demo** các chức năng sau khi ghép code xong, đưa vào `docs/`.
 
 ---
 
@@ -174,43 +174,3 @@ class VeFactory { public: static Ve* taoVe(int loai, /* tham số */); };
 ```
 
 **Doanh thu theo chuyến** = tổng giá các vé chưa hủy + phần tiền giữ lại của vé đã hủy (giá vé − tiền hoàn).
-
----
-
-## 5. Tiến độ (điều chỉnh theo hạn nộp thầy giao)
-
-| Giai đoạn | Thời gian | Việc cần xong | Người chịu trách nhiệm |
-|-----------|-----------|---------------|------------------------|
-| **1. Khởi động** | 03/12 – 06/12 | Mọi người cài Git, nhận lời mời repo, clone về máy. Nhóm trưởng đẩy khung `.h`. Huyền xong `ThoiGian`. | Cả nhóm |
-| **2. Code phần riêng** | 07/12 – 16/12 | Mỗi người cài đặt xong file của mình, tự viết `main` thử riêng (không commit file thử), mở Pull Request. | Từng người |
-| **3. Ghép + kiểm thử** | 17/12 – 21/12 | Merge tất cả vào `main`, chạy các test case của Ngọc Anh, sửa lỗi. | Giang + Ngọc Anh |
-| **4. Báo cáo + slide** | 22/12 – 26/12 | Mỗi người viết phần báo cáo của mình; UML (Huyền), slide (Khánh Linh), ảnh demo (Thùy Linh); Giang tổng hợp. | Cả nhóm |
-| **5. Nộp bài** | Trước hạn ≥ 1 ngày | Kiểm tra lần cuối repo, file báo cáo trong `docs/`. | Giang |
-
----
-
-## 6. Quy trình làm việc với GitHub
-
-1. **Lần đầu:** chấp nhận lời mời trong email GitHub → `git clone <link repo>` → `git checkout <branch của mình>`.
-2. **Mỗi lần ngồi code:**
-   ```
-   git pull origin main          # lấy code mới nhất của nhóm
-   ... code ...
-   git add src/TenFile.h src/TenFile.cpp
-   git commit -m "Them ham tinhTienHoan cho HoanMotPhan"
-   git push
-   ```
-3. Xong một phần → lên GitHub bấm **Compare & pull request** vào `main`, nhóm trưởng duyệt rồi merge.
-4. **Không** push thẳng lên `main`. **Không** commit file `.exe`, `.o`.
-5. Commit **thường xuyên, nội dung rõ ràng** – thầy có thể xem lịch sử commit để đánh giá đóng góp từng người.
-
----
-
-## 7. Tiêu chí "xong" cho mỗi phần
-
-- [ ] Biên dịch không lỗi, không cảnh báo nghiêm trọng (Dev-C++: bật `-std=c++11`).
-- [ ] Đúng tên hàm theo mục 4.
-- [ ] Có dùng `virtual` / ghi đè đúng chỗ (kế thừa và đa hình là trọng tâm chấm điểm).
-- [ ] Có destructor giải phóng bộ nhớ cho các đối tượng tạo bằng `new`.
-- [ ] Nhập sai (chữ, số âm, rỗng) không làm chương trình treo hoặc thoát.
-- [ ] Đã viết đoạn mô tả phần của mình cho báo cáo.
