@@ -1,0 +1,22 @@
+# File bien dich C/C++
+*.exe
+*.o
+*.obj
+*.out
+*.a
+*.lib
+*.dll
+
+# Dev-C++ / Code::Blocks / VS Code
+*.layout
+*.depend
+Makefile.win
+bin/
+obj/
+.vscode/
+*.cbp
+
+# He dieu hanh
+Thumbs.db
+desktop.ini
+.DS_Store
