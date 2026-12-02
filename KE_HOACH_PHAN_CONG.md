@@ -1,7 +1,9 @@
 # KẾ HOẠCH PHÂN CÔNG – BÀI TẬP LỚN LẬP TRÌNH HƯỚNG ĐỐI TƯỢNG
 
 **Nhóm 1 – Chủ đề 7: Đặt vé máy bay theo hạng ghế**
-Ngôn ngữ: C++ (chương trình console, chuẩn C++11) · Nộp bài: GitHub (repo private)
+Ngôn ngữ: C++ (chương trình console, chuẩn C++11)
+
+**Link repository:** https://github.com/Giang2101/BTL-OOP-DatVeMayBay
 
 ---
 

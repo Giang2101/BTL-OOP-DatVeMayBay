@@ -13,7 +13,7 @@ Chương trình console C++ (chuẩn C++11) quản lý chuyến bay, sơ đồ g
 | Phạm Thanh Huyền | 257140210044 | Chính sách hoàn (Strategy), tính thời gian |
 | Bùi Thái Thùy Linh | 257480201062 | Chuyến bay, sơ đồ ghế, Hành khách |
 
-Kế hoạch chi tiết: [KE_HOACH_PHAN_CONG.md](KE_HOACH_PHAN_CONG.md)
+Kế hoạch chi tiết: [KE_HOACH_PHAN_CONG.md](KE_HOACH_PHAN_CONG.md) · Bản Word/PDF: [docs/](docs/)
 
 ## Chức năng
 
