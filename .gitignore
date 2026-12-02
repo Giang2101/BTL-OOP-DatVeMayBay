@@ -20,3 +20,6 @@ obj/
 Thumbs.db
 desktop.ini
 .DS_Store
+
+# File tam cua Word / Office
+~$*
