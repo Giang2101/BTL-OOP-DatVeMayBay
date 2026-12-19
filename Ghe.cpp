@@ -1,4 +1,3 @@
-// Ghe.cpp - Cai dat cay ke thua Ghe (Chu Ngoc Anh)
 #include "Ghe.h"
 
 // ===================== Ghe =====================
