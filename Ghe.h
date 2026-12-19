@@ -1,5 +1,3 @@
-// Ghe.h - Cay ke thua Ghe (Chu Ngoc Anh)
-// Ghe (truu tuong) -> GheThuong -> GhePhoThong -> GheThuongGia
 #ifndef GHE_H
 #define GHE_H
 
@@ -17,11 +15,11 @@ public:
     virtual ~Ghe() {}
 
     // Ham ao thuan tuy - moi hang ghe ghi de
-    virtual double giaCoBan() const = 0;      // gia co ban 1 chieu (VND)
-    virtual int hanhLyMienPhi() const = 0;    // kg
+    virtual double giaCoBan() const = 0;      
+    virtual int hanhLyMienPhi() const = 0;    
     virtual string tenHang() const = 0;
     virtual string quyenLoi() const = 0;
-    virtual char kyHieu() const = 0;          // ky tu in tren so do ghe
+    virtual char kyHieu() const = 0;          
 
     string getMa() const;
     bool getDaDat() const;
