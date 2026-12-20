@@ -3,15 +3,15 @@
 using namespace std;
 
 ChuyenBay::ChuyenBay(const string& ma, const string& diemDi, const string& diemDen,
-                     const NgayGio& gioKhoiHanh, long long giaCoBan)
+                     const NgayGio& gioKhoiHanh, int giaCoBan)
     : ma_(ma), diemDi_(diemDi), diemDen_(diemDen), gioKhoiHanh_(gioKhoiHanh),
       giaCoBan_(giaCoBan), doanhThu_(0) {
     soDo_.resize(SO_HANG);
     for (int h = 0; h < SO_HANG; h++) {
         for (int c = 0; c < SO_COT; c++) {
-            if (h < 2) soDo_[h].push_back(make_unique<GheThuongGia>(h, c));
-            else if (h < 4) soDo_[h].push_back(make_unique<GhePhoThong>(h, c));
-            else soDo_[h].push_back(make_unique<GheThuong>(h, c));
+            if (h < 2) soDo_[h].push_back(unique_ptr<Ghe>(new GheThuongGia(h, c)));
+            else if (h < 4) soDo_[h].push_back(unique_ptr<Ghe>(new GhePhoThong(h, c)));
+            else soDo_[h].push_back(unique_ptr<Ghe>(new GheThuong(h, c)));
         }
     }
 }
