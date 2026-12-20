@@ -1,0 +1,156 @@
+#include <iostream>
+#include <cstring>
+using namespace std;
+// LOP HANH KHACH
+class HanhKhach {
+public:
+    char maHK[10], hoTen[50], CCCD[15], soDienThoai[15];
+
+    void inThongTin() {
+        cout << "\nMa HK: " << maHK;
+        cout << "\nHo ten: " << hoTen;
+        cout << "\nCCCD: " << CCCD;
+        cout << "\nSo dien thoai: " << soDienThoai;
+    }
+};
+// LOP GHE
+class Ghe {
+public:
+    char maGhe[5], loaiGhe[30];
+    int daDat;
+
+    Ghe() {
+        daDat = 0;
+    }
+};
+// LOP CHUYEN BAY
+class ChuyenBay {
+public:
+    char maChuyen[10], diemDi[30], diemDen[30];
+    Ghe ghe[20][6];
+    ChuyenBay() {
+        char cot[] = "ABCDEF";
+
+        for (int i = 0; i < 20; i++) {
+            for (int j = 0; j < 6; j++) {
+                sprintf(ghe[i][j].maGhe, "%c%d", cot[j], i + 1);
+
+                if (i < 2)
+                    strcpy(ghe[i][j].loaiGhe, "Thuong gia");
+                else if (i < 5)
+                    strcpy(ghe[i][j].loaiGhe, "Pho thong dac biet");
+                else
+                    strcpy(ghe[i][j].loaiGhe, "Pho thong");
+            }
+        }
+    }
+    // TIM GHE
+    Ghe* timGhe(char ma[]) {
+        for (int i = 0; i < 20; i++)
+            for (int j = 0; j < 6; j++)
+                if (strcmp(ghe[i][j].maGhe, ma) == 0)
+                    return &ghe[i][j];
+
+        return NULL;
+    }
+    // DAT GHE
+    int datGhe(char ma[]) {
+        Ghe* g = timGhe(ma);
+
+        if (g == NULL || g->daDat == 1)
+            return 0;
+
+        g->daDat = 1;
+        return 1;
+    }
+    // HUY GHE
+    void huyGhe(char ma[]) {
+        Ghe* g = timGhe(ma);
+
+        if (g != NULL)
+            g->daDat = 0;
+    }
+    // DEM GHE TRONG
+    int soGheTrong() {
+        int dem = 0;
+
+        for (int i = 0; i < 20; i++)
+            for (int j = 0; j < 6; j++)
+                if (ghe[i][j].daDat == 0)
+                    dem++;
+
+        return dem;
+    }
+    // IN SO DO GHE
+    void inSoDoGhe() {
+        cout << "\n    A   B   C   D   E   F";
+        for (int i = 0; i < 20; i++) {
+            cout << "\n" << i + 1 << "   ";
+            for (int j = 0; j < 6; j++) {
+                if (ghe[i][j].daDat == 1)
+                    cout << "[X] ";
+                else
+                    cout << "[ ] ";
+            }
+        }
+    }
+};
+int main() {
+    ChuyenBay cb;
+    HanhKhach hk;
+    char ma[5];
+
+    cout << "Nhap ma chuyen: ";
+    cin >> cb.maChuyen;
+    cout << "Nhap diem di: ";
+    cin >> cb.diemDi;
+    cout << "Nhap diem den: ";
+    cin >> cb.diemDen;
+
+    cout << "\nNhap ma hanh khach: ";
+    cin >> hk.maHK;
+    cout << "Nhap ho ten: ";
+    cin.ignore();
+    cin.getline(hk.hoTen, 50);
+    cout << "Nhap CCCD: ";
+    cin >> hk.CCCD;
+    cout << "Nhap so dien thoai: ";
+    cin >> hk.soDienThoai;
+
+    cout << "\nTHONG TIN CHUYEN BAY";
+    cout << "\nMa chuyen: " << cb.maChuyen;
+    cout << "\nDiem di: " << cb.diemDi;
+    cout << "\nDiem den: " << cb.diemDen;
+
+    cout << "\n\nTHONG TIN HANH KHACH";
+    hk.inThongTin();
+
+    cout << "\n\nSO DO GHE BAN DAU";
+    cb.inSoDoGhe();
+
+    cout << "\n\nNhap ma ghe muon dat: ";
+    cin >> ma;
+
+    if (cb.datGhe(ma) == 1)
+        cout << "Dat ghe thanh cong!";
+    else
+        cout << "Dat ghe that bai!";
+
+    cout << "\nSo ghe trong: " << cb.soGheTrong();
+
+    cout << "\n\nSO DO GHE SAU KHI DAT";
+    cb.inSoDoGhe();
+
+    cout << "\n\nNhap ma ghe muon huy: ";
+    cin >> ma;
+
+    cb.huyGhe(ma);
+
+    cout << "Huy ghe thanh cong!";
+    cout << "\nSo ghe trong: " << cb.soGheTrong();
+
+    cout << "\n\nSO DO GHE SAU KHI HUY";
+    cb.inSoDoGhe();
+
+    return 0;
+}

@@ -27,15 +27,14 @@ BTL-OOP-DatVeMayBay/
 ├── KE_HOACH_PHAN_CONG.md
 ├── docs/                    # Báo cáo, sơ đồ UML, slide, ảnh chụp màn hình
 └── src/
-    ├── ThoiGian.h / .cpp        (Huyền)
     ├── NhapLieu.h / .cpp        (Giang)
-    ├── Ghe.h / .cpp             (Ngọc Anh)
+    ├── Ghe.h / .cpp             (Huyền)
     ├── HanhKhach.h / .cpp       (Thùy Linh)
-    ├── ChuyenBay.h / .cpp       (Thùy Linh)
-    ├── ChinhSachHoan.h / .cpp   (Huyền)
-    ├── Ve.h / .cpp              (Khánh Linh)
-    ├── VeFactory.h / .cpp       (Khánh Linh)
-    ├── HeThongDatVe.h / .cpp    (Giang)
+    ├── ChuyenBay.h / .cpp       (Khánh Linh)
+    ├── ChinhSachHoan.h / .cpp   (Ngọc Anh)
+    ├── Ve.h / .cpp              (Thùy Linh)
+    ├── VeFactory.h / .cpp       (Thùy Linh)
+    ├── HeThongDatVe.h / .cpp    (Khánh Linh)
     └── main.cpp                 (Giang)
 ```
 
@@ -74,7 +73,7 @@ BTL-OOP-DatVeMayBay/
 
 - Viết **kịch bản kiểm thử** (test case) cho cả chương trình khi ghép code.
 
-### 3.3. Nguyễn Khánh Linh – Vé + Factory
+### 3.3. Bùi Thái Thùy Linh – Vé + Factory
 - `Ve` (lớp trừu tượng) → `VeMotChieu`, `VeKhuHoi`.
 - Hàm ảo: `giaVe()`, `hanhLyMienPhi()`, `ghiChuHuy()`, `inThongTin()`.
   - `VeMotChieu::giaVe()` = giá ghế chiều đi.
@@ -84,7 +83,7 @@ BTL-OOP-DatVeMayBay/
 - `VeFactory::taoVe(loai, ...)` – tạo đúng đối tượng `VeMotChieu`/`VeKhuHoi` theo lựa chọn của người dùng.
 - Làm **slide thuyết trình**.
 
-### 3.4. Phạm Thanh Huyền – Chính sách hoàn + Thời gian
+### 3.4. Chu Ngọc Anh – Chính sách hoàn + Thời gian
 - `ThoiGian.h/.cpp` (**làm trước tiên**, vì người khác cần dùng):
   - `struct ThoiDiem { int ngay, thang, nam, gio, phut; };`
   - `bool hopLe(ThoiDiem)` – kiểm tra ngày tháng hợp lệ (tháng 2, năm nhuận...).
@@ -97,7 +96,7 @@ BTL-OOP-DatVeMayBay/
 - Viết mục **"Cách tính khoảng thời gian trước giờ bay"** trong báo cáo (đề bắt buộc).
 - Vẽ **sơ đồ lớp UML tổng** (ghép phần của mọi người) bằng draw.io / StarUML.
 
-### 3.5. Bùi Thái Thùy Linh – Chuyến bay + Hành khách
+### 3.5. Nguyễn Khánh Linh – Chuyến bay + Hành khách
 - `HanhKhach`: mã HK, họ tên, CCCD, số điện thoại; `inThongTin()`.
 - `ChuyenBay`:
   - Mã chuyến, điểm đi, điểm đến, giờ bay (`ThoiDiem`).
