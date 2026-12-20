@@ -1,7 +1,4 @@
-
 #include "Ve.h"
-
-// ================= HAM VE =================
 Ve::Ve(int ma, const HanhKhach& h, const string& mc,
        Ghe* g, int gia) {
     maVe = ma;
@@ -11,7 +8,6 @@ Ve::Ve(int ma, const HanhKhach& h, const string& mc,
     giaCoBan = gia;
     daHuy = 0;
 }
-
 int Ve::hanhLyMienPhi() const {
     return ghe->hanhLy();
 }
@@ -41,8 +37,6 @@ void Ve::inVe() const {
     cout << "  Gia ve     : " << giaVe() << " VND\n";
     cout << "  Ghi chu huy: " << ghiChuHuy() << "\n";
 }
-
-// ================= VE MOT CHIEU =================
 double VeMotChieu::giaVe() const {
     return giaCoBan * ghe->heSoGia() / 100;
 }
@@ -54,12 +48,9 @@ string VeMotChieu::ghiChuHuy() const {
 string VeMotChieu::loaiVe() const {
     return "Mot chieu";
 }
-
-// ================= VE KHU HOI =================
 double VeKhuHoi::giaVe() const {
     return giaCoBan * ghe->heSoGia() / 100 * 2 * 90 / 100;
 }
-
 string VeKhuHoi::ghiChuHuy() const {
     return "Hoan tren gia khu hoi (da giam 10%)";
 }
@@ -67,8 +58,6 @@ string VeKhuHoi::ghiChuHuy() const {
 string VeKhuHoi::loaiVe() const {
     return "Khu hoi";
 }
-
-// ================= DOANH THU =================
 double doanhThuTheoChuyen(Ve* dsVe[], int n, string maChuyen) {
     double tong = 0;
 
@@ -78,6 +67,5 @@ double doanhThuTheoChuyen(Ve* dsVe[], int n, string maChuyen) {
             tong += dsVe[i]->giaVe();
         }
     }
-
     return tong;
 }
