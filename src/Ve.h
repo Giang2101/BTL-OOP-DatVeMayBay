@@ -3,10 +3,7 @@
 #include <string>
 #include "HanhKhach.h"
 #include "Ghe.h"
-
 using namespace std;
-
-// ================= VE =================
 class Ve {
 protected:
     int maVe;
@@ -15,7 +12,6 @@ protected:
     Ghe* ghe;
     int giaCoBan;
     int daHuy;
-
 public:
     Ve(int ma, const HanhKhach& h, const string& mc,
        Ghe* g, int gia);
@@ -34,8 +30,6 @@ public:
     void huy();
     void inVe() const;
 };
-
-// ================= VE MOT CHIEU =================
 class VeMotChieu : public Ve {
 public:
     VeMotChieu(int ma, const HanhKhach& h, const string& mc,
@@ -46,8 +40,6 @@ public:
     string ghiChuHuy() const;
     string loaiVe() const;
 };
-
-// ================= VE KHU HOI =================
 class VeKhuHoi : public Ve {
 public:
     VeKhuHoi(int ma, const HanhKhach& h, const string& mc,
@@ -58,6 +50,4 @@ public:
     string ghiChuHuy() const;
     string loaiVe() const;
 };
-
-// ================= DOANH THU =================
 double doanhThuTheoChuyen(Ve* dsVe[], int n, string maChuyen);
