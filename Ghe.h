@@ -1,12 +1,10 @@
 #pragma once
 #include <string>
-
 // Ghe -> GheThuong -> GhePhoThong -> GheThuongGia
 class Ghe {
 protected:
     int hang_, cot_;
     int daDat_; // 0 = chua dat, 1 = da dat
-
 public:
     Ghe(int hang, int cot);
     virtual ~Ghe() {}
