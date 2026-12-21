@@ -34,7 +34,7 @@ public:
     int heSoGia() const override { return 100; }
     int hanhLy() const override { return 20; }
     std::string tenHang() const override { return "Pho thong dac biet"; }
-    std::string kyHieu() const override { return "D"; }
+    std::string kyHieu() const override { return "B"; }
 };
 
 class GheThuongGia : public GhePhoThong {
@@ -43,5 +43,5 @@ public:
     int heSoGia() const override { return 150; }
     int hanhLy() const override { return 30; }
     std::string tenHang() const override { return "Thuong gia"; }
-    std::string kyHieu() const override { return "T"; }
+    std::string kyHieu() const override { return "G"; }
 };
