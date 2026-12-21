@@ -1,6 +1,6 @@
-#pragma once
+#include<stdio>
 #include <string>
-// Ghe -> GheThuong -> GhePhoThong -> GheThuongGia
+
 class Ghe {
 protected:
     int hang_, cot_;
@@ -8,6 +8,7 @@ protected:
 public:
     Ghe(int hang, int cot);
     virtual ~Ghe() {}
+
     virtual int heSoGia() const = 0;
     virtual int hanhLy() const = 0;
     virtual std::string tenHang() const = 0;
