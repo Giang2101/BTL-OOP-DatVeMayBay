@@ -58,14 +58,3 @@ string VeKhuHoi::ghiChuHuy() const {
 string VeKhuHoi::loaiVe() const {
     return "Khu hoi";
 }
-double doanhThuTheoChuyen(Ve* dsVe[], int n, string maChuyen) {
-    double tong = 0;
-
-    for (int i = 0; i < n; i++) {
-        if (dsVe[i]->getMaChuyen() == maChuyen &&
-            dsVe[i]->daBiHuy() == 0) {
-            tong += dsVe[i]->giaVe();
-        }
-    }
-    return tong;
-}
