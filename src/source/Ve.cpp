@@ -1,4 +1,4 @@
-#include "Ve.h"
+#include "../include/Ve.h"
 #include <iostream>
 using namespace std;
 Ve::Ve(int maVe, const HanhKhach& hk, const string& maChuyen, Ghe* ghe, int giaCoBan)

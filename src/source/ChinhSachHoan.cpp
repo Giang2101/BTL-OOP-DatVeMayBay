@@ -1,4 +1,4 @@
-#include "ChinhSachHoan.h"
+#include "../include/ChinhSachHoan.h"
 
 std::unique_ptr<ChinhSachHoan> chonChinhSach(int soGio) {
     if (soGio >= 7 * 24) return std::unique_ptr<ChinhSachHoan>(new HoanToanBo());

@@ -1,6 +1,6 @@
 #include <iostream>
-#include "HeThongDatVe.h"
-#include "NhapLieu.h"
+#include "../include/HeThongDatVe.h"
+#include "../include/NhapLieu.h"
 using namespace std;
 
 void hienMenu() {

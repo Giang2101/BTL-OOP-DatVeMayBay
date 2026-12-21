@@ -1,4 +1,4 @@
-#include "VeFactory.h"
+#include "../include/VeFactory.h"
 
 std::unique_ptr<Ve> VeFactory::taoVe(int loai, int maVe, const HanhKhach& hk,
                                      const std::string& maChuyen, Ghe* ghe, int giaCoBan) {

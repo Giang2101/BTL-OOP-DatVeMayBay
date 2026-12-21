@@ -1,4 +1,4 @@
-#include "NhapLieu.h"
+#include "../include/NhapLieu.h"
 #include <iostream>
 using namespace std;
 

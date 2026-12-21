@@ -28,15 +28,17 @@ Kế hoạch ban đầu: [KE_HOACH_PHAN_CONG.md](KE_HOACH_PHAN_CONG.md) · Bản
 ## Biên dịch và chạy
 
 ```
-g++ -std=c++11 src/*.cpp -o DatVeMayBay
+g++ -std=c++11 src/source/*.cpp -o DatVeMayBay
 ./DatVeMayBay
 ```
 
-**Dev-C++:** File → New → Project → Console Application. Bấm chuột phải vào project → *Add to project*, chọn tất cả file trong `src/`. Vào *Tools → Compiler Options*, tích *Add the following commands when calling the compiler* và gõ `-std=c++11`. Bấm F11 để chạy.
+**Dev-C++:** File → New → Project → Console Application. Bấm chuột phải vào project → *Add to project*, chọn tất cả file trong `src/include/` và `src/source/` (có thể tạo 2 thư mục ảo bằng *Add Folder* cho gọn). Vào *Tools → Compiler Options*, tích *Add the following commands when calling the compiler* và gõ `-std=c++11`. Bấm F11 để chạy.
 
 Chạy thử nhanh với dữ liệu mẫu: `DatVeMayBay < test/du_lieu_mau.txt`, so sánh với `test/ket_qua_mau.txt`.
 
 ## Cấu trúc mã nguồn
+
+File khai báo `.h` nằm trong `src/include/`, file cài đặt `.cpp` nằm trong `src/source/`.
 
 | File | Nội dung |
 |------|----------|
@@ -61,6 +63,7 @@ Chạy thử nhanh với dữ liệu mẫu: `DatVeMayBay < test/du_lieu_mau.txt`
 
 ## Cấu trúc thư mục
 
-- `src/` – mã nguồn (.h, .cpp)
+- `src/include/` – file khai báo lớp (.h)
+- `src/source/` – file cài đặt (.cpp) và `main.cpp`
 - `test/` – dữ liệu mẫu và kết quả chạy mẫu
 - `docs/` – kế hoạch, báo cáo, slide

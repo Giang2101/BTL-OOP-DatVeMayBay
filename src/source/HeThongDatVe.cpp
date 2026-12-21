@@ -1,8 +1,8 @@
-#include "HeThongDatVe.h"
+#include "../include/HeThongDatVe.h"
 #include <iostream>
-#include "ChinhSachHoan.h"
-#include "NhapLieu.h"
-#include "VeFactory.h"
+#include "../include/ChinhSachHoan.h"
+#include "../include/NhapLieu.h"
+#include "../include/VeFactory.h"
 using namespace std;
 
 int HeThongDatVe::timChuyen(const string& ma) const {

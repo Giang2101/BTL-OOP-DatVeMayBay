@@ -1,4 +1,4 @@
-#include "NgayGio.h"
+#include "../include/NgayGio.h"
 
 NgayGio::NgayGio(int ngay, int thang, int nam, int gio)
     : ngay_(ngay), thang_(thang), nam_(nam), gio_(gio) {}
