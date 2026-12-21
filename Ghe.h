@@ -41,11 +41,3 @@ public:
     std::string kyHieu() const override { return "D"; }
 };
 
-class GheThuongGia : public GhePhoThong {
-public:
-    GheThuongGia(int hang, int cot) : GhePhoThong(hang, cot) {}
-    int heSoGia() const override { return 300; }
-    int hanhLy() const override { return 40; }
-    std::string tenHang() const override { return "Thuong gia"; }
-    std::string kyHieu() const override { return "T"; }
-};
