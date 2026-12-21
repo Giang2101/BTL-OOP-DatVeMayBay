@@ -15,8 +15,8 @@ public:
     int cot() const { return cot_; }
     int daDat() const { return daDat_; }
     void datGhe() { daDat_ = 1; }
-    void traGhe() { daDat_ = 0; }
-    std::string tenGhe() const;
+    
+
 };
 
 class GheThuong : public Ghe {
