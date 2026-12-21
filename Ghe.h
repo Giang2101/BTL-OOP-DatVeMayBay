@@ -1,19 +1,16 @@
-#include<stdio>
+#pragma once
 #include <string>
-
 class Ghe {
-protected:
+protect:
     int hang_, cot_;
     int daDat_; // 0 = chua dat, 1 = da dat
 public:
     Ghe(int hang, int cot);
     virtual ~Ghe() {}
-
     virtual int heSoGia() const = 0;
     virtual int hanhLy() const = 0;
     virtual std::string tenHang() const = 0;
     virtual std::string kyHieu() const = 0;
-
     int hang() const { return hang_; }
     int cot() const { return cot_; }
     int daDat() const { return daDat_; }
