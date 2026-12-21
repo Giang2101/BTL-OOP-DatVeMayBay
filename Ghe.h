@@ -8,7 +8,6 @@ protected:
 public:
     Ghe(int hang, int cot);
     virtual ~Ghe() {}
-
     virtual int heSoGia() const = 0;
     virtual int hanhLy() const = 0;
     virtual std::string tenHang() const = 0;
@@ -19,7 +18,6 @@ public:
     int daDat() const { return daDat_; }
     void datGhe() { daDat_ = 1; }
     void traGhe() { daDat_ = 0; }
-
     std::string tenGhe() const;
 };
 
@@ -41,3 +39,11 @@ public:
     std::string kyHieu() const override { return "D"; }
 };
 
+class GheThuongGia : public GhePhoThong {
+public:
+    GheThuongGia(int hang, int cot) : GhePhoThong(hang, cot) {}
+    int heSoGia() const override { return 300; }
+    int hanhLy() const override { return 40; }
+    std::string tenHang() const override { return "Thuong gia"; }
+    std::string kyHieu() const override { return "T"; }
+};
