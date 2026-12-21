@@ -1,0 +1,154 @@
+===== NHAP DANH SACH CHUYEN BAY =====
+Nhap so chuyen bay (1-50): 
+--- Chuyen bay thu 1/1 ---
+  Ma chuyen bay:   Diem di:   Diem den:   Gio khoi hanh:
+  Ngay (1-31):   Thang (1-12):   Nam (2026-2030):   Gio (0-23):   Gia ve pho thong (VND, toi da 10000000):   => Them chuyen bay thanh cong!
+
+=============== MENU ===============
+ 1. Xem danh sach chuyen va so do ghe
+ 2. Dat ve
+ 3. Huy ve va hoan tien
+ 4. Tim chuyen theo tuyen
+ 5. Doanh thu theo chuyen
+ 6. Them chuyen bay (quan tri)
+ 0. Thoat
+====================================
+Nhap lua chon: 
+--- DAT VE ---
+
+  1. VN101 | Ha Noi -> Da Nang | 20/12/2026 8h | Gia: 1000000 VND
+  0. Quay lai
+  Chon chuyen:   Ten hanh khach:   So dien thoai:   1. Ve mot chieu
+  2. Ve khu hoi (giam 10%)
+  Chon loai ve: 
+  Chuyen VN101: Ha Noi -> Da Nang
+  T = Thuong gia, D = Pho thong dac biet, P = Pho thong, X = Da dat
+
+         A   B   C   D
+  Hang 1  [T] [T] [T] [T]  Thuong gia
+  Hang 2  [T] [T] [T] [T]  Thuong gia
+  Hang 3  [D] [D] [D] [D]  Pho thong dac biet
+  Hang 4  [D] [D] [D] [D]  Pho thong dac biet
+  Hang 5  [P] [P] [P] [P]  Pho thong
+  Hang 6  [P] [P] [P] [P]  Pho thong
+  Hang 7  [P] [P] [P] [P]  Pho thong
+  Hang 8  [P] [P] [P] [P]  Pho thong
+
+  Da dat 0/32 ghe
+  Chon hang ghe (1-8):   Chon cot ghe (1=A, 2=B, 3=C, 4=D): 
+  => DAT VE THANH CONG!
+  Ma ve      : 1
+  Loai ve    : Khu hoi
+  Hanh khach : Nguyen Van A - 0912345678
+  Chuyen bay : VN101
+  Ghe        : 1B (Thuong gia)
+  Hanh ly    : 40 kg mien phi
+  Gia ve     : 5400000 VND
+  Ghi chu huy: Hoan tren gia khu hoi (da giam 10%)
+
+=============== MENU ===============
+ 1. Xem danh sach chuyen va so do ghe
+ 2. Dat ve
+ 3. Huy ve va hoan tien
+ 4. Tim chuyen theo tuyen
+ 5. Doanh thu theo chuyen
+ 6. Them chuyen bay (quan tri)
+ 0. Thoat
+====================================
+Nhap lua chon: 
+--- DAT VE ---
+
+  1. VN101 | Ha Noi -> Da Nang | 20/12/2026 8h | Gia: 1000000 VND
+  0. Quay lai
+  Chon chuyen:   Ten hanh khach:   So dien thoai:   1. Ve mot chieu
+  2. Ve khu hoi (giam 10%)
+  Chon loai ve: 
+  Chuyen VN101: Ha Noi -> Da Nang
+  T = Thuong gia, D = Pho thong dac biet, P = Pho thong, X = Da dat
+
+         A   B   C   D
+  Hang 1  [T] [X] [T] [T]  Thuong gia
+  Hang 2  [T] [T] [T] [T]  Thuong gia
+  Hang 3  [D] [D] [D] [D]  Pho thong dac biet
+  Hang 4  [D] [D] [D] [D]  Pho thong dac biet
+  Hang 5  [P] [P] [P] [P]  Pho thong
+  Hang 6  [P] [P] [P] [P]  Pho thong
+  Hang 7  [P] [P] [P] [P]  Pho thong
+  Hang 8  [P] [P] [P] [P]  Pho thong
+
+  Da dat 1/32 ghe
+  Chon hang ghe (1-8):   Chon cot ghe (1=A, 2=B, 3=C, 4=D):   [Loi] Ghe 1B da co nguoi dat, chon ghe khac!
+
+=============== MENU ===============
+ 1. Xem danh sach chuyen va so do ghe
+ 2. Dat ve
+ 3. Huy ve va hoan tien
+ 4. Tim chuyen theo tuyen
+ 5. Doanh thu theo chuyen
+ 6. Them chuyen bay (quan tri)
+ 0. Thoat
+====================================
+Nhap lua chon: 
+--- XEM SO DO GHE ---
+
+  1. VN101 | Ha Noi -> Da Nang | 20/12/2026 8h | Gia: 1000000 VND
+  0. Quay lai
+  Chon chuyen: 
+  Chuyen VN101: Ha Noi -> Da Nang
+  T = Thuong gia, D = Pho thong dac biet, P = Pho thong, X = Da dat
+
+         A   B   C   D
+  Hang 1  [T] [X] [T] [T]  Thuong gia
+  Hang 2  [T] [T] [T] [T]  Thuong gia
+  Hang 3  [D] [D] [D] [D]  Pho thong dac biet
+  Hang 4  [D] [D] [D] [D]  Pho thong dac biet
+  Hang 5  [P] [P] [P] [P]  Pho thong
+  Hang 6  [P] [P] [P] [P]  Pho thong
+  Hang 7  [P] [P] [P] [P]  Pho thong
+  Hang 8  [P] [P] [P] [P]  Pho thong
+
+  Da dat 1/32 ghe
+
+=============== MENU ===============
+ 1. Xem danh sach chuyen va so do ghe
+ 2. Dat ve
+ 3. Huy ve va hoan tien
+ 4. Tim chuyen theo tuyen
+ 5. Doanh thu theo chuyen
+ 6. Them chuyen bay (quan tri)
+ 0. Thoat
+====================================
+Nhap lua chon: 
+--- HUY VE VA HOAN TIEN ---
+  Nhap ma ve:   Thoi diem huy ve:
+  Ngay (1-31):   Thang (1-12):   Nam (2026-2030):   Gio (0-23): 
+  Con lai    : 120 gio truoc gio bay
+  Chinh sach : Huy truoc 48 gio -> hoan 50%
+  Gia ve     : 5400000 VND
+  Tien hoan  : 2700000 VND
+  => Huy ve thanh cong!
+
+=============== MENU ===============
+ 1. Xem danh sach chuyen va so do ghe
+ 2. Dat ve
+ 3. Huy ve va hoan tien
+ 4. Tim chuyen theo tuyen
+ 5. Doanh thu theo chuyen
+ 6. Them chuyen bay (quan tri)
+ 0. Thoat
+====================================
+Nhap lua chon: 
+--- DOANH THU THEO CHUYEN ---
+  VN101 (Ha Noi -> Da Nang): 0 ghe da dat, doanh thu 2700000 VND
+  TONG DOANH THU: 2700000 VND
+
+=============== MENU ===============
+ 1. Xem danh sach chuyen va so do ghe
+ 2. Dat ve
+ 3. Huy ve va hoan tien
+ 4. Tim chuyen theo tuyen
+ 5. Doanh thu theo chuyen
+ 6. Them chuyen bay (quan tri)
+ 0. Thoat
+====================================
+Nhap lua chon: Tam biet!
