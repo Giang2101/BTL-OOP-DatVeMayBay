@@ -22,7 +22,7 @@ public:
 class GheThuong : public Ghe {
 public:
     GheThuong(int hang, int cot) : Ghe(hang, cot) {}
-    int heSoGia() const override { return 100; }
+    int heSoGia() const override { return 50 }
     int hanhLy() const override { return 20; }
     std::string tenHang() const override { return "Pho thong"; }
     std::string kyHieu() const override { return "P"; }
@@ -31,7 +31,7 @@ public:
 class GhePhoThong : public GheThuong {
 public:
     GhePhoThong(int hang, int cot) : GheThuong(hang, cot) {}
-    int heSoGia() const override { return 150; }
+    int heSoGia() const override { return 100; }
     int hanhLy() const override { return 30; }
     std::string tenHang() const override { return "Pho thong dac biet"; }
     std::string kyHieu() const override { return "D"; }
@@ -40,7 +40,7 @@ public:
 class GheThuongGia : public GhePhoThong {
 public:
     GheThuongGia(int hang, int cot) : GhePhoThong(hang, cot) {}
-    int heSoGia() const override { return 300; }
+    int heSoGia() const override { return 150; }
     int hanhLy() const override { return 40; }
     std::string tenHang() const override { return "Thuong gia"; }
     std::string kyHieu() const override { return "T"; }
